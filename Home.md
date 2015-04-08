@@ -1,3 +1,6 @@
 Welcome to the The Semi-Cultured Cyberpunk wiki!
 
-I have no idea what the fuck I'm doing, but this is a test page until I get to my main computer.
+I'm too much of a lazy bastard to write full articles, but _you_ can be the hero and write some articles about the /cyber/ life!
+
+
+Topics can be pretty broad-ranging. Think about blending in- not just dressing like a normie, but the psychology of blending into a crowd. Think about pentesting, or ham radios, or babby's first linux distro, or some info on nootropics- anything that a /cyber/ protagonist could do and more.
